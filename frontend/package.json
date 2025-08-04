@@ -1,0 +1,12 @@
+{
+  "name": "fake-news-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-scripts": "^5.0.0",
+    "axios": "^1.0.0",
+    "i18next": "^22.0.0"
+  }
+}

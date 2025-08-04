@@ -1,0 +1,8 @@
+# Python dependencies
+fastapi
+uvicorn
+pytesseract
+scikit-learn
+pandas
+sqlalchemy
+# ...add more as needed
